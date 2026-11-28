@@ -164,10 +164,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 0,
         "18m": 12.0
       },
-      "note": "",
+      "note": "Prorrogação de 12 meses removida por adequação orçamentária (sem rendimentos futuros).",
       "isReallocation": false
     },
     {
@@ -593,10 +593,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "approvedTotal": 60000.0,
       "executed": 0.0,
       "pdfBalance": 60000.0,
-      "category": "Computadores (resultado)",
-      "linkType": "computers_result",
-      "plannedSpend": 0.0,
-      "note": "Não é descontado aqui: os computadores individuais são o resultado de cada cenário (quantos cabem a R$ 15.000)."
+      "category": "Removida",
+      "linkType": "manual",
+      "plannedSpend": 0,
+      "note": "Rubrica removida da projeção por decisão do usuário (computadores de uso diário zerados)."
     },
     {
       "id": "rubrica-7",
@@ -643,8 +643,8 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "pdfBalance": 6500.0,
       "category": "Demais rubricas",
       "linkType": "manual",
-      "plannedSpend": 6500.0,
-      "note": ""
+      "plannedSpend": 23300.92,
+      "note": "Inclui R$ 6.500,00 do plano original + R$ 16.800,92 do saldo residual do remanejamento de 12 meses."
     },
     {
       "id": "rubrica-10",

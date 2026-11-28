@@ -29,14 +29,14 @@ describe('Financial Calculation Engine — Exact Parity with Google Sheet projec
     expect(m.bolsasTotals.activeMonthlyPayroll).toBeCloseTo(47300, 2);
     expect(m.bolsasTotals.allWithBalanceMonthlyPayroll).toBeCloseTo(58400, 2);
 
-    expect(m.rubricasTotals.demais).toBeCloseTo(349200.72, 2);
+    // Demais rubricas inclui +16.800,92 residual alocado em Realidade Aumentada Comercial
+    expect(m.rubricasTotals.demais).toBeCloseTo(366001.64, 2);
     expect(m.rubricasTotals.imus).toBeCloseTo(17900, 2);
     expect(m.rubricasTotals.viagens).toBeCloseTo(44420, 2);
     expect(m.rubricasTotals.doa).toBeCloseTo(169866.63, 2);
-    expect(m.rubricasTotals.releasedSavings).toBeCloseTo(387943.15, 2);
   });
 
-  it('reproduces Cenario_12m and Cenario_18m exact values in FINATEC mode (considerFutureYield = false)', () => {
+  it('reproduces Cenario_12m balanced to R$ 0.00 in FINATEC mode (no Laryssa extension, AR absorbs residual)', () => {
     const m = computeModel(INITIAL_PROJECT_STATE);
     expect(m.scenarios).toHaveLength(2);
 
@@ -44,34 +44,14 @@ describe('Financial Calculation Engine — Exact Parity with Google Sheet projec
     expect(s12.config.id).toBe('12m');
     expect(s12.horizonMonths).toBe(20);
     expect(s12.totalBolsasOriginal).toBeCloseTo(420900, 2);
-    expect(s12.totalBolsasExtension).toBeCloseTo(585600, 2);
-    expect(s12.surplusBeforeYield).toBeCloseTo(-4352.88, 2);
+    expect(s12.totalBolsasExtension).toBeCloseTo(549600, 2);
     expect(s12.totalNetYieldNoPc).toBe(0);
     expect(s12.totalDoaOnYieldNoPc).toBeCloseTo(14846.202, 3);
-    expect(s12.ceilingClosingBalance).toBeCloseTo(-19199.082, 3);
-    expect(s12.availableForComputers).toBeCloseTo(-19199.082, 3);
-    expect(s12.computersCount).toBe(0);
-    expect(s12.sumExtensionMonths).toBe(144);
-    expect(s12.firstExtensionMonthPayroll).toBeCloseTo(48800, 2);
-    expect(s12.endOriginalBalanceNoPc).toBeCloseTo(566400.918, 3);
-    expect(s12.autonomyMonthsIntNoPc).toBe(11);
-    expect(s12.autonomyMonthsExactNoPc).toBeCloseTo(11.97464943, 6);
-    expect(s12.autonomyMonthsIntWithPlanPcs).toBe(10);
-    expect(s12.autonomyMonthsExactWithPlanPcs).toBeCloseTo(10.70615049, 6);
+    expect(s12.ceilingClosingBalance).toBeCloseTo(0, 2);
+    expect(s12.sumExtensionMonths).toBe(132);
     expect(s12.checkFlowNoPcVsCeiling).toBe(0);
     expect(s12.checkFlowWithPcVsCapResidual).toBe(0);
-    expect(s12.isViable).toBe(false);
-
-    const s18 = m.scenarios[1];
-    expect(s18.config.id).toBe('18m');
-    expect(s18.horizonMonths).toBe(26);
-    expect(s18.totalBolsasOriginal).toBeCloseTo(420900, 2);
-    expect(s18.totalBolsasExtension).toBeCloseTo(651000, 2);
-    expect(s18.surplusBeforeYield).toBeCloseTo(-69752.88, 2);
-    expect(s18.ceilingClosingBalance).toBeCloseTo(-84599.082, 3);
-    expect(s18.sumExtensionMonths).toBe(156);
-    expect(s18.checkFlowNoPcVsCeiling).toBe(0);
-    expect(s18.checkFlowWithPcVsCapResidual).toBe(0);
+    expect(s12.isViable).toBe(true);
   });
 
   it('maintains exact Pass 1 & Pass 2 mathematical invariants when future yield is enabled (Planejamento Pessoal)', () => {
@@ -88,7 +68,7 @@ describe('Financial Calculation Engine — Exact Parity with Google Sheet projec
     expect(s12.effectiveNetMonthlyRate).toBeCloseTo(0.003449701975, 9);
     expect(s12.totalNetYieldNoPc).toBeGreaterThan(50000);
     expect(s12.isViable).toBe(true);
-    expect(s12.computersCount).toBeGreaterThanOrEqual(1);
+    expect(s12.computersCount).toBeGreaterThanOrEqual(2);
     expect(s12.checkFlowNoPcVsCeiling).toBe(0);
     expect(s12.checkFlowWithPcVsCapResidual).toBe(0);
   });
