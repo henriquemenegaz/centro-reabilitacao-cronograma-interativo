@@ -29,14 +29,14 @@ describe('Financial Calculation Engine — Exact Parity with Google Sheet projec
     expect(m.bolsasTotals.activeMonthlyPayroll).toBeCloseTo(47300, 2);
     expect(m.bolsasTotals.allWithBalanceMonthlyPayroll).toBeCloseTo(58400, 2);
 
-    // Demais rubricas inclui +16.800,92 residual alocado em Realidade Aumentada Comercial
-    expect(m.rubricasTotals.demais).toBeCloseTo(366001.64, 2);
+    // Demais rubricas inclui +1.800,92 residual alocado em Realidade Aumentada Comercial (total AR = 8.300,92)
+    expect(m.rubricasTotals.demais).toBeCloseTo(351001.64, 2);
     expect(m.rubricasTotals.imus).toBeCloseTo(17900, 2);
     expect(m.rubricasTotals.viagens).toBeCloseTo(44420, 2);
     expect(m.rubricasTotals.doa).toBeCloseTo(169866.63, 2);
   });
 
-  it('reproduces Cenario_12m balanced to R$ 0.00 in FINATEC mode (no Laryssa extension, AR absorbs residual)', () => {
+  it('reproduces Cenario_12m balanced to R$ 0.00 in FINATEC mode (Laryssa 5m ext, AR absorbs R$ 1.800,92)', () => {
     const m = computeModel(INITIAL_PROJECT_STATE);
     expect(m.scenarios).toHaveLength(2);
 
@@ -44,11 +44,11 @@ describe('Financial Calculation Engine — Exact Parity with Google Sheet projec
     expect(s12.config.id).toBe('12m');
     expect(s12.horizonMonths).toBe(20);
     expect(s12.totalBolsasOriginal).toBeCloseTo(420900, 2);
-    expect(s12.totalBolsasExtension).toBeCloseTo(549600, 2);
+    expect(s12.totalBolsasExtension).toBeCloseTo(564600, 2);
     expect(s12.totalNetYieldNoPc).toBe(0);
     expect(s12.totalDoaOnYieldNoPc).toBeCloseTo(14846.202, 3);
     expect(s12.ceilingClosingBalance).toBeCloseTo(0, 2);
-    expect(s12.sumExtensionMonths).toBe(132);
+    expect(s12.sumExtensionMonths).toBe(137);
     expect(s12.checkFlowNoPcVsCeiling).toBe(0);
     expect(s12.checkFlowWithPcVsCapResidual).toBe(0);
     expect(s12.isViable).toBe(true);

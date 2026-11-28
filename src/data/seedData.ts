@@ -164,10 +164,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 0,
+        "12m": 5,
         "18m": 12.0
       },
-      "note": "Prorrogação de 12 meses removida por adequação orçamentária (sem rendimentos futuros).",
+      "note": "Máximo de 5 meses adicionais na prorrogação de 12m comportado pelo orçamento sem rendimentos futuros.",
       "isReallocation": false
     },
     {
@@ -643,8 +643,8 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "pdfBalance": 6500.0,
       "category": "Demais rubricas",
       "linkType": "manual",
-      "plannedSpend": 23300.92,
-      "note": "Inclui R$ 6.500,00 do plano original + R$ 16.800,92 do saldo residual do remanejamento de 12 meses."
+      "plannedSpend": 8300.92,
+      "note": "Inclui R$ 6.500,00 do plano original + R$ 1.800,92 de saldo residual do remanejamento de 12 meses."
     },
     {
       "id": "rubrica-10",
