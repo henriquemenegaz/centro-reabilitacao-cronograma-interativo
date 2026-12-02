@@ -25,10 +25,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
     "doaOnFutureYield": true,
     "doaOnAccumulatedYield": true,
     "doaYieldRate": 0.15,
-    "intlTicketsTotal": 4.0,
+    "intlTicketsTotal": 6,
     "intlTicketUnitPrice": 10000.0,
     "intlTicketsPlanned": 2.0,
-    "intlPerDiemTotal": 28.0,
+    "intlPerDiemTotal": 45,
     "intlPerDiemUsd": 370.0,
     "usdBrlRate": 6.0,
     "intlPerDiemAlreadyPaid": 17.0,
@@ -54,7 +54,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 12,
         "18m": 18.0
       },
       "note": "",
@@ -76,7 +76,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 12,
         "18m": 12.0
       },
       "note": "",
@@ -98,7 +98,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 12,
         "18m": 12.0
       },
       "note": "",
@@ -120,7 +120,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 12,
         "18m": 12.0
       },
       "note": "",
@@ -142,7 +142,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 6.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Sem pagamento desde 06/2026 (6 de 8 cotas); restam 2 cotas de saldo. Padrão: 0 meses (decisão do usuário); editável.",
@@ -164,7 +164,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 5,
+        "12m": 6,
         "18m": 12.0
       },
       "note": "Máximo de 5 meses adicionais na prorrogação de 12m comportado pelo orçamento sem rendimentos futuros.",
@@ -186,7 +186,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 6,
         "18m": 12.0
       },
       "note": "",
@@ -208,7 +208,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 0.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Nunca paga. Padrão: 0 meses (decisão do usuário); editável.",
@@ -230,7 +230,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 0.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Linha esgotada (jan–mar/2026); o bolsista continua na linha de R$ 2.100.",
@@ -252,7 +252,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 7.5,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 6,
         "18m": 18.0
       },
       "note": "Saldo de R$ 30.000 cobre 7,5 cotas de R$ 4.000; para pagar os 8 meses faltam R$ 2.000 (a linha absorveu 4 pagamentos de R$ 1.500 de jan–abr/2026).",
@@ -274,7 +274,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 0.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Nunca paga. Padrão: 0 meses (decisão do usuário); editável.",
@@ -296,7 +296,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 2.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Defesa em dez/2026; última parcela como mestrando em dez/2026 (2 meses no período projetado) e saldo restante de R$ 16.800,00 zerado na projeção.",
@@ -318,7 +318,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 3,
       "originalMonths": 6.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 6,
         "18m": 12.0
       },
       "note": "Nova bolsa como Mestre a partir de jan/2027 (6 meses restantes no período original: jan–jun/2027), custeada por remanejamento.",
@@ -340,7 +340,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Graduação em dez/2026; última parcela de graduação em dez/2026 (2 meses no período projetado = R$ 2.200,00) e saldo restante de R$ 8.800,00 zerado na projeção.",
@@ -362,7 +362,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 3,
       "originalMonths": 0.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 6,
         "18m": 12.0
       },
       "note": "Nova bolsa como Graduada a partir de jan/2027 (6 meses restantes no período original: jan–jun/2027), custeada por remanejamento.",
@@ -384,7 +384,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 0.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Nunca paga. Padrão: 0 meses (decisão do usuário); editável.",
@@ -406,7 +406,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 0.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Nunca paga. Padrão: 0 meses (decisão do usuário); editável.",
@@ -428,7 +428,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 6,
         "18m": 12.0
       },
       "note": "Aditivado de R$ 1.500 para R$ 2.100 em 04/2026.",
@@ -450,7 +450,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 0.0,
       "extensionMonths": {
-        "12m": 0.0,
+        "12m": 0,
         "18m": 0.0
       },
       "note": "Linha esgotada (mai–jun/2026); a bolsista continua na linha de doutorado.",
@@ -469,13 +469,13 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "extractName": "ESTEVAO LOPES",
       "statusOverride": null,
       "currentUnitValue": 1500.0,
-      "startMonth": 1,
-      "originalMonths": 7.0,
+      "startMonth": 3,
+      "originalMonths": 6,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 6,
         "18m": 12.0
       },
-      "note": "Nomeado no plano, mas sem nenhum pagamento no extrato. Padrão: 0 meses (decisão do usuário); editável.",
+      "note": "Início em jan/2027 (6 meses no período original + 6 meses na prorrogação).",
       "isReallocation": false
     },
     {
@@ -494,7 +494,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 3,
       "originalMonths": 6.0,
       "extensionMonths": {
-        "12m": 12.0,
+        "12m": 6,
         "18m": 12.0
       },
       "note": "Nova bolsa como Mestrando a partir de jan/2027 (6 meses restantes no período original: jan–jun/2027), custeada por remanejamento.",
@@ -593,10 +593,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "approvedTotal": 60000.0,
       "executed": 0.0,
       "pdfBalance": 60000.0,
-      "category": "Removida",
+      "category": "Demais rubricas",
       "linkType": "manual",
-      "plannedSpend": 0,
-      "note": "Rubrica removida da projeção por decisão do usuário (computadores de uso diário zerados)."
+      "plannedSpend": 60000,
+      "note": "4 computadores individuais (R$ 15.000 cada) mantidos integralmente no orçamento."
     },
     {
       "id": "rubrica-7",
@@ -643,8 +643,8 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "pdfBalance": 6500.0,
       "category": "Demais rubricas",
       "linkType": "manual",
-      "plannedSpend": 8300.92,
-      "note": "Inclui R$ 6.500,00 do plano original + R$ 1.800,92 de saldo residual do remanejamento de 12 meses."
+      "plannedSpend": 6500,
+      "note": "Valor inicial do plano de trabalho mantido (R$ 6.500,00)."
     },
     {
       "id": "rubrica-10",
