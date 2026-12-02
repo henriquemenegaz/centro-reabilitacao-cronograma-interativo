@@ -164,10 +164,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 6,
+        "12m": 3,
         "18m": 12.0
       },
-      "note": "Máximo de 5 meses adicionais na prorrogação de 12m comportado pelo orçamento sem rendimentos futuros.",
+      "note": "Prorrogação reduzida a 3 meses (jul–set/2027) para fechar o orçamento sem rendimentos futuros.",
       "isReallocation": false
     },
     {
@@ -627,8 +627,8 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "pdfBalance": 17900.0,
       "category": "IMUs",
       "linkType": "manual",
-      "plannedSpend": 17900.0,
-      "note": "Aquisição das IMUs conforme o plano."
+      "plannedSpend": 18660.92,
+      "note": "IMUs conforme o plano (R$ 17.900,00) + R$ 760,92 de saldo residual do remanejamento."
     },
     {
       "id": "rubrica-9",
