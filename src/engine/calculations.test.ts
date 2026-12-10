@@ -30,14 +30,14 @@ describe('Financial Calculation Engine — Exact Parity with Google Sheet projec
     expect(m.bolsasTotals.allWithBalanceMonthlyPayroll).toBeCloseTo(58400, 2);
 
     // Viagens: 4 passagens (40.000) + 28 diárias (62.160) = 102.160
-    // Demais rubricas inclui 60.000 de computadores de uso diário + 6.500 RA = 409.200,72
+    // Demais rubricas inclui 60.000 de PCs diários + 18.000 PC compartilhado + 6.500 RA + 5.000 Livros + 5.000 Software = 437.200,72
     expect(m.rubricasTotals.viagens).toBeCloseTo(102160, 2);
-    expect(m.rubricasTotals.demais).toBeCloseTo(409200.72, 2);
-    expect(m.rubricasTotals.imus).toBeCloseTo(18660.92, 2);
+    expect(m.rubricasTotals.demais).toBeCloseTo(437200.72, 2);
+    expect(m.rubricasTotals.imus).toBeCloseTo(36860.92, 2);
     expect(m.rubricasTotals.doa).toBeCloseTo(169866.63, 2);
   });
 
-  it('reproduces Cenario_12m in FINATEC mode (sem rendimento futuro) balanced to R$ 0,00 (Laryssa 3m, residual em IMUs)', () => {
+  it('reproduces Cenario_12m in FINATEC mode (sem rendimento futuro) balanced to R$ 0,00 (Profs 10m, Laryssa 6m, PC comp. mantido, Livros+Software 10k, residual em IMUs)', () => {
     const m = computeModel(INITIAL_PROJECT_STATE);
     expect(m.scenarios).toHaveLength(2);
 
@@ -45,11 +45,11 @@ describe('Financial Calculation Engine — Exact Parity with Google Sheet projec
     expect(s12.config.id).toBe('12m');
     expect(s12.horizonMonths).toBe(20);
     expect(s12.totalBolsasOriginal).toBeCloseTo(419400, 2);
-    expect(s12.totalBolsasExtension).toBeCloseTo(449400, 2);
+    expect(s12.totalBolsasExtension).toBeCloseTo(403200, 2);
     expect(s12.totalNetYieldNoPc).toBe(0);
     expect(s12.totalDoaOnYieldNoPc).toBeCloseTo(14846.202, 3);
     expect(s12.ceilingClosingBalance).toBeCloseTo(0, 2);
-    expect(s12.sumExtensionMonths).toBe(93);
+    expect(s12.sumExtensionMonths).toBe(88);
     expect(s12.checkFlowNoPcVsCeiling).toBe(0);
     expect(s12.checkFlowWithPcVsCapResidual).toBe(0);
     expect(s12.isViable).toBe(true);

@@ -54,10 +54,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12,
+        "12m": 10,
         "18m": 18.0
       },
-      "note": "",
+      "note": "Prorrogação ajustada para 10 meses (jul/2027–abr/2028) para comportar Livros, Software, computador compartilhado e 6 meses de Laryssa sem rendimentos futuros.",
       "isReallocation": false
     },
     {
@@ -76,10 +76,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12,
+        "12m": 10,
         "18m": 12.0
       },
-      "note": "",
+      "note": "Prorrogação ajustada para 10 meses (jul/2027–abr/2028) para comportar Livros, Software, computador compartilhado e 6 meses de Laryssa sem rendimentos futuros.",
       "isReallocation": false
     },
     {
@@ -98,10 +98,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12,
+        "12m": 10,
         "18m": 12.0
       },
-      "note": "",
+      "note": "Prorrogação ajustada para 10 meses (jul/2027–abr/2028) para comportar Livros, Software, computador compartilhado e 6 meses de Laryssa sem rendimentos futuros.",
       "isReallocation": false
     },
     {
@@ -120,10 +120,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 12,
+        "12m": 10,
         "18m": 12.0
       },
-      "note": "",
+      "note": "Prorrogação ajustada para 10 meses (jul/2027–abr/2028) para comportar Livros, Software, computador compartilhado e 6 meses de Laryssa sem rendimentos futuros.",
       "isReallocation": false
     },
     {
@@ -164,10 +164,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "startMonth": 1,
       "originalMonths": 8.0,
       "extensionMonths": {
-        "12m": 3,
+        "12m": 6,
         "18m": 12.0
       },
-      "note": "Prorrogação reduzida a 3 meses (jul–set/2027) para fechar o orçamento sem rendimentos futuros.",
+      "note": "Prorrogação restaurada para 6 meses (jul–dez/2027), no mesmo padrão dos demais bolsistas.",
       "isReallocation": false
     },
     {
@@ -627,8 +627,8 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "pdfBalance": 17900.0,
       "category": "IMUs",
       "linkType": "manual",
-      "plannedSpend": 18660.92,
-      "note": "IMUs conforme o plano (R$ 17.900,00) + R$ 760,92 de saldo residual do remanejamento."
+      "plannedSpend": 36860.92,
+      "note": "IMUs conforme o plano (R$ 17.900,00) + R$ 18.960,92 de saldo residual do remanejamento."
     },
     {
       "id": "rubrica-9",
@@ -657,10 +657,10 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "approvedTotal": 18000.0,
       "executed": 0.0,
       "pdfBalance": 18000.0,
-      "category": "Removida",
+      "category": "Demais rubricas",
       "linkType": "manual",
-      "plannedSpend": 0.0,
-      "note": "Rubrica removida da projeção por decisão do usuário (computador compartilhado / de simulações)."
+      "plannedSpend": 18000.0,
+      "note": "Computador de simulações/compartilhado mantido no orçamento (R$ 18.000,00)."
     },
     {
       "id": "rubrica-11",
@@ -837,6 +837,38 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "linkType": "doa_yield",
       "plannedSpend": 0.0,
       "note": "DOA sobre rendimento futuro é calculada mês a mês nas abas de cenário."
+    },
+    {
+      "id": "rubrica-22",
+      "rubrica": "Equipamentos e Material Permanente",
+      "item": "Livros / Material Bibliográfico",
+      "grouping": "Principal",
+      "pdfNote": "Inclusão no remanejamento (dez/2026)",
+      "approvedQty": 0.0,
+      "unitValue": 0.0,
+      "approvedTotal": 0.0,
+      "executed": 0.0,
+      "pdfBalance": 0.0,
+      "category": "Demais rubricas",
+      "linkType": "manual",
+      "plannedSpend": 5000.0,
+      "note": "Nova rubrica de material bibliográfico/livros incluída no remanejamento (Despesas de Capital)."
+    },
+    {
+      "id": "rubrica-23",
+      "rubrica": "Outros Serviços de Terceiros - Pessoa Jurídica",
+      "item": "Licenças de Software",
+      "grouping": "Principal",
+      "pdfNote": "Inclusão no remanejamento (dez/2026)",
+      "approvedQty": 0.0,
+      "unitValue": 0.0,
+      "approvedTotal": 0.0,
+      "executed": 0.0,
+      "pdfBalance": 0.0,
+      "category": "Demais rubricas",
+      "linkType": "manual",
+      "plannedSpend": 5000.0,
+      "note": "Nova rubrica de licenças/assinaturas de software incluída no remanejamento (Despesas de Custeio)."
     }
   ],
   "scenarios": [
