@@ -777,7 +777,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
     {
       "id": "rubrica-18",
       "rubrica": "Outros Serviços de Terceiros - Pessoa Jurídica",
-      "item": "Pagamento de taxa de publicação",
+      "item": "Pagamento de taxa de publicação / inscrição em congresso",
       "grouping": "Principal",
       "pdfNote": "",
       "approvedQty": 2.0,
@@ -788,7 +788,7 @@ export const INITIAL_PROJECT_STATE: ProjectState = {
       "category": "Demais rubricas",
       "linkType": "manual",
       "plannedSpend": 30000.0,
-      "note": ""
+      "note": "Inclui taxa de publicação e inscrição em congresso (normalmente a inscrição em congresso inclui a publicação nos anais)."
     },
     {
       "id": "rubrica-19",
